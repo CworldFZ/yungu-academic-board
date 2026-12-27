@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "云谷学业看板",
+  "version": "1.0.0",
+  "description": "在 task.yungu.org 上一键汇总自己的学业进展：每科创面雷达图、分项得分、与年级平均的差距。数据纯本地处理，不上传。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://task.yungu.org/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "云谷学业看板",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "host_permissions": ["https://task.yungu.org/*"]
+}
